@@ -1,0 +1,3 @@
+On 28 March 2026, I reflect on open source.
+I use git daily, and for me freedom means freedom.
+One day, I will build a coding tool and share it with the world.
